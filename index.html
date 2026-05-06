@@ -1,0 +1,104 @@
+<!-- index.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+
+  <title>Campus Notifications System</title>
+
+  <!-- Material UI Font -->
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&display=swap"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <h1>Campus Notifications System</h1>
+
+    <div class="nav-buttons">
+      <button id="allBtn">All Notifications</button>
+
+      <button id="priorityBtn">
+        Priority Notifications
+      </button>
+
+      <button id="markAllReadBtn">Mark All as Read</button>
+    </div>
+  </header>
+
+  <!-- Filters -->
+  <section class="filters">
+
+    <div class="filter-group">
+      <label>Top N</label>
+
+      <input
+        type="number"
+        id="limitInput"
+        value="10"
+        min="1"
+        max="50"
+      />
+    </div>
+
+    <div class="filter-group">
+      <label>Notification Type</label>
+
+      <select id="typeFilter">
+        <option value="">All</option>
+        <option value="Placement">
+          Placement
+        </option>
+        <option value="Result">
+          Result
+        </option>
+        <option value="Event">
+          Event
+        </option>
+      </select>
+    </div>
+
+  </section>
+
+  <!-- Loader -->
+  <div id="loader" class="loader">
+    Loading Notifications...
+  </div>
+
+  <!-- Notifications Container -->
+  <section
+    id="notificationContainer"
+    class="notification-container"
+  ></section>
+
+  <!-- Pagination -->
+  <section class="pagination-section">
+
+    <button id="prevPage">
+      Previous
+    </button>
+
+    <span id="pageNumber">
+      Page 1
+    </span>
+
+    <button id="nextPage">
+      Next
+    </button>
+
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
